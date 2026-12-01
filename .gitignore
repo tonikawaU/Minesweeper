@@ -1,0 +1,10 @@
+*
+!*.*
+!*/
+*.o
+*.ppu
+*.exe
+*.ppdb
+*.bak*.pas
+*.win.bak*.pas
+*.win.pas
